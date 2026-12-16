@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+# отчёты и демо, создаваемые локально
+report.html
+report.json
+demo-repo/
+*.log
+.DS_Store
+Thumbs.db
